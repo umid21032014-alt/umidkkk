@@ -1,0 +1,78 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+}
+
+body{
+    background-color: pink;
+
+}
+
+.container{
+    margin: 0 auto;
+    padding: 0 170px;
+}
+
+.main{
+    width: 1440px;
+    border: 2px solid black;
+}
+
+.h1{
+  text-align: center;
+  color: white;
+  font-weight: 400;
+  font-size: 64px;
+}
+
+.span{
+    color: yellow;
+    font-weight: 700;
+}
+
+.nav{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 46px 0;
+
+}
+
+#logo{
+    font-size: 40px;
+    font-weight: 400;
+}
+
+.nav li{
+    font-size: 15px;
+    font-weight: 600;
+}
+
+
+.img{
+    width: 300px;
+    height: 140px;
+
+}
+
+.div{
+    border: 2px solid black;
+    width: 300px;
+    height: 300px;
+
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    color: white;
+    background-color: black;
+}
+.card {
+    display: flex;
+    flex-wrap: wrap;
+    width: 800px;
+    gap: 100px;
+    justify-content: center;
+}
